@@ -1,0 +1,17 @@
+/* FONDO GENERAL */
+body {
+    background-image: url("../imagenes/dibujo_granja.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* TITULOS DEL ENCABEZADO */
+#encabezado h1,
+#encabezado h4 {
+    color: rgb(22, 128, 56);
+}
